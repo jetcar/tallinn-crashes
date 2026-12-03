@@ -8339,7 +8339,7 @@ POLE220000090,2022-07-19 03:21:00,0,1,1,Katleri tn,9a,,Lasnamäe linnaosa,Ühes�
 2317262041902,2026-09-12 20:31:00,0,1,1,Sõpruse pst,249,,Mustamäe linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6584702.0,538756.0
 2315262046738,2026-09-13 18:39:00,0,1,1,Herne tn,26,,Kesklinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,1,0,6587763.0,542925.0
 2317262042177,2026-09-14 09:22:00,0,1,1,Kopli tn,69e,,Põhja-Tallinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,0,,
-2317262042200,2026-09-14 12:10:00,0,1,1,Tulika tn,28,,Kristiine linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6588207.0,540790.0
+2317262042200,2026-09-14 12:09:00,0,1,1,Tulika tn,28,,Kristiine linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6588207.0,540790.0
 2317262042324,2026-09-14 16:44:00,0,1,1,Linnu tee,,Varese tn,Kristiine linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6586274.0,540297.0
 2315262046921,2026-09-14 17:14:00,0,2,2,A. Lauteri tn,1,,Kesklinna linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6588615.0,542860.0
 2315262046927,2026-09-14 17:43:00,0,2,3,Järvevana tee,7m,,Kesklinna linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,1,1,6585257.0,541858.0
@@ -8353,7 +8353,7 @@ POLE220000090,2022-07-19 03:21:00,0,1,1,Katleri tn,9a,,Lasnamäe linnaosa,Ühes�
 2315262048057,2026-09-20 12:49:00,0,1,3,Merivälja tee,,,Pirita linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6593630.0,547596.0
 2317262043476,2026-09-20 22:30:00,0,1,2,Paldiski mnt,135a,,Haabersti linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6587799.0,537729.0
 2315262048200,2026-09-21 06:14:00,0,1,1,J. Kunderi põik,,,Kesklinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,1,6588412.0,543808.0
-2317262043507,2026-09-21 08:40:00,0,1,1,Sõpruse pst,245,,Mustamäe linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,,,,6584692.0,538863.0
+2317262043507,2026-09-21 08:40:00,0,1,1,Sõpruse pst,245,,Mustamäe linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6584692.0,538863.0
 2317262043583,2026-09-21 15:47:00,0,1,2,Kalaranna tn,,Suur-Patarei tn,Põhja-Tallinna linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6590282.0,542252.0
 2317262043612,2026-09-21 18:41:00,0,1,1,Tondi tn,51,,Kristiine linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6585710.0,541151.0
 2315262048398,2026-09-22 07:33:00,0,1,1,Filtri tee,,,Kesklinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,0,6587619.0,543710.0
@@ -8382,13 +8382,13 @@ POLE220000090,2022-07-19 03:21:00,0,1,1,Katleri tn,9a,,Lasnamäe linnaosa,Ühes�
 2315262050454,2026-10-02 17:00:00,0,1,1,Pae tn,1,,Lasnamäe linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,1,0,6587870.0,545357.0
 2317262045747,2026-10-03 03:15:00,0,1,1,Mustamäe tee,50a,,Kristiine linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,1,6586654.0,539222.0
 2317262045807,2026-10-03 14:55:00,0,1,1,Vana-Rannamõisa tee,,,Haabersti linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,1,0,6588380.0,535286.0
-2315262050879,2026-10-04 18:40:00,0,1,2,P. Pinna tn,10,,Lasnamäe linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6589271.0,547413.0
+2315262050879,2026-10-04 18:30:00,0,1,2,P. Pinna tn,10,,Lasnamäe linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6589271.0,547413.0
 2317262046266,2026-10-05 21:22:00,0,1,1,Järveotsa tee,51,,Haabersti linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,1,0,6585809.0,536686.0
 2317262046310,2026-10-06 07:35:00,0,1,2,Sõpruse pst,257,,Mustamäe linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,1,6584637.0,538554.0
 2317262046315,2026-10-06 08:51:00,0,1,2,Keskuse tn,14c,,Mustamäe linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,1,0,6584926.0,538294.0
 2317262046318,2026-10-06 09:05:00,0,1,1,Abara tn,10,,Haabersti linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,0,6589391.0,533199.0
-2315262051258,2026-10-06 16:29:00,0,1,1,Jõe tn,7,,Kesklinna linnaosa,Teadmata,Teadmata,0,1,0,6589217.0,543337.0
-2315262051742,2026-10-09 07:05:00,0,1,1,Suur-Sõjamäe tn,,Tapri tn,Lasnamäe linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6586778.0,549521.0
+2315262051258,2026-10-06 16:29:00,0,1,1,Jõe tn,7,,Kesklinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,1,0,6589217.0,543337.0
+2315262051742,2026-10-09 07:00:00,0,1,1,Suur-Sõjamäe tn,,Tapri tn,Lasnamäe linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6586778.0,549521.0
 2317262046881,2026-10-09 09:20:00,0,1,2,Mustamäe tee,112,,Mustamäe linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,1,6585274.0,538445.0
 2315262051826,2026-10-09 15:31:00,0,1,2,Pärnu mnt,104,,Kesklinna linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,1,6586747.0,541970.0
 2317262046946,2026-10-09 16:50:00,0,1,1,Pärnu mnt,477,,Nõmme linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6579685.0,535852.0
@@ -8399,6 +8399,7 @@ POLE220000090,2022-07-19 03:21:00,0,1,1,Katleri tn,9a,,Lasnamäe linnaosa,Ühes�
 2315262052504,2026-10-12 21:06:00,0,1,1,Pärnu mnt,,Tõnismägi,Kesklinna linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6583358.0,538550.0
 2315262052601,2026-10-13 15:59:00,0,1,1,Virmalise tn,,Väike-Ameerika tn,Kesklinna linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6587586.0,541966.0
 2317262047649,2026-10-13 17:27:00,0,1,2,Vabaduse pst,158a,,Nõmme linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,1,6581147.0,536732.0
+2315262052776,2026-10-14 15:24:00,0,1,2,Pärnu mnt,139e/2,,Kesklinna linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6585424.0,541571.0
 2315262052849,2026-10-14 22:00:00,0,1,1,Kose tee,,,Pirita linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,0,6591605.0,547817.0
 2315262052876,2026-10-15 05:18:00,0,1,1,R. Tobiase tn,3,,Kesklinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,1,6588784.0,543946.0
 2315262052943,2026-10-15 14:51:00,0,1,1,Laagna tee,8,,Kesklinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,1,6588497.0,544640.0
@@ -8419,6 +8420,8 @@ POLE220000090,2022-07-19 03:21:00,0,1,1,Katleri tn,9a,,Lasnamäe linnaosa,Ühes�
 2315262054351,2026-10-22 14:27:00,0,1,1,Tartu mnt,84e,,Kesklinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,1,6587608.0,544307.0
 2317262049282,2026-10-22 18:31:00,0,1,0,Helme tn,,,Põhja-Tallinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,0,6589063.0,539918.0
 2317262049435,2026-10-23 14:50:00,0,1,2,Pärnu mnt,238,,Nõmme linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6584207.0,540896.0
+2317262049642,2026-10-23 20:26:00,0,1,1,Järveotsa tee,35b,,Haabersti linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6585667.0,536395.0
+2315262054718,2026-10-24 06:28:00,0,1,2,Uus-Sadama tn,19,,Kesklinna linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6589542.0,543580.0
 2317262049614,2026-10-24 13:58:00,0,1,1,Põhja pst,29,,Põhja-Tallinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,1,0,6589827.0,542543.0
 2315262054784,2026-10-24 16:47:00,0,3,1,Merivälja tee,,Mähe tee,Pirita linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6593630.0,547596.0
 2315262055220,2026-10-26 15:57:00,0,1,2,Tähesaju tee,27,,Lasnamäe linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,1,6589876.0,548768.0
@@ -8426,3 +8429,72 @@ POLE220000090,2022-07-19 03:21:00,0,1,1,Katleri tn,9a,,Lasnamäe linnaosa,Ühes�
 2317262050463,2026-10-29 03:05:00,0,1,1,Lille tn,,,Kristiine linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,1,6588179.0,540393.0
 2317262050553,2026-10-29 17:57:00,0,1,1,Virve tn,5a,,Kristiine linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,0,6584868.0,541298.0
 2315262055892,2026-10-30 06:05:00,0,1,2,Endla tn,4,,Kesklinna linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6588300.0,541798.0
+2315262055916,2026-10-30 11:23:00,0,1,1,Lagedi tee,,,Lasnamäe linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,0,6589111.0,551891.0
+2317262050678,2026-10-30 12:42:00,0,1,0,Toompuiestee,37,,Põhja-Tallinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,0,6589356.0,541831.0
+2317262050689,2026-10-30 13:48:00,0,1,1,Sepapere tn,6,,Haabersti linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,0,6587646.0,535357.0
+2317262050744,2026-10-30 18:13:00,0,1,2,Sõle tn,16,,Põhja-Tallinna linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,1,6588859.0,540471.0
+2317262050885,2026-10-31 12:10:00,0,1,3,Sõpruse pst,,Tedre tn,Kristiine linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6586254.0,540155.0
+2317262050905,2026-10-31 14:22:00,0,1,1,Nelgi tn,30,,Nõmme linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6582146.0,540344.0
+2317262051060,2026-11-01 00:46:00,0,1,1,Köie tn,6,,Põhja-Tallinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,1,6590231.0,541920.0
+2315262056641,2026-11-02 13:57:00,0,1,0,Tartu mnt,,,Kesklinna linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6584184.0,546847.0
+2317262051358,2026-11-02 18:08:00,0,1,1,Siili tn,7c,,Mustamäe linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,1,6585871.0,540159.0
+2317262051372,2026-11-02 19:32:00,0,1,1,Viljandi mnt,3/1,,Nõmme linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6584012.0,541389.0
+2315262056713,2026-11-02 19:56:00,0,1,1,Rävala pst,,Lembitu tn,Kesklinna linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6588498.0,542674.0
+2315262056863,2026-11-03 18:50:00,0,1,2,Paldiski mnt,13,,Kesklinna linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,1,0,6588766.0,541350.0
+2317262051594,2026-11-04 09:52:00,0,1,2,Paldiski mnt,65,,Kristiine linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6588189.0,540162.0
+2317262051598,2026-11-04 10:05:00,0,1,2,Tulika tn,37,,Kristiine linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6587643.0,541153.0
+2317262051668,2026-11-04 17:17:00,0,1,1,Paldiski mnt,102,,Haabersti linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6587835.0,537003.0
+2317262051787,2026-11-05 13:00:00,0,2,4,Päevalille tn,2,,Haabersti linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6587216.0,536817.0
+2317262051840,2026-11-05 19:24:00,0,1,1,Pärnu mnt,386/1,,Nõmme linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6582941.0,537880.0
+2317262052060,2026-11-07 02:40:00,0,1,1,Toompuiestee,37a,,Põhja-Tallinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,1,6589403.0,541728.0
+2315262057569,2026-11-07 16:14:00,0,1,2,Kaarli pst,2,,Kesklinna linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,1,0,0,6588605.0,542108.0
+2317262052155,2026-11-07 16:22:00,0,1,1,Vesilennuki tn,1,,Põhja-Tallinna linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6590543.0,541907.0
+2315262057764,2026-11-08 14:50:00,0,1,0,Punane tn,,,Lasnamäe linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,0,6589005.0,547978.0
+2317262052402,2026-11-08 20:16:00,0,1,1,Vabaduse pst,179,,Nõmme linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6581212.0,537022.0
+2317262052454,2026-11-09 07:49:00,0,1,3,TALLINN - PALDISKI,,,Haabersti linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6586383.0,537291.0
+2317262052507,2026-11-09 13:54:00,0,1,1,Niine tn,6,,Põhja-Tallinna linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6589823.0,542043.0
+2315262057965,2026-11-09 16:19:00,0,1,1,Ümera tn,5,,Lasnamäe linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6589830.0,550513.0
+2317262052719,2026-11-10 16:54:00,0,1,1,Sõpruse pst,212a,,Mustamäe linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,0,6585191.0,539616.0
+2315262058202,2026-11-10 21:37:00,0,1,1,Nurmenuku tee,63,,Pirita linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6595069.0,549950.0
+2315262058203,2026-11-10 21:39:00,0,1,1,Järvevana tee,,,Kesklinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,0,6586373.0,543052.0
+2317262052955,2026-11-11 21:04:00,0,1,1,Ehitajate tee,102,,Mustamäe linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6586186.0,537679.0
+2315262058467,2026-11-12 14:45:00,0,1,0,Punane tn,67,,Lasnamäe linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,0,6589190.0,548276.0
+2315262058628,2026-11-13 15:57:00,0,1,1,K. Kärberi tn,18,,Lasnamäe linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6590014.0,549952.0
+2315262058687,2026-11-13 21:06:00,0,1,1,Linnamäe tee,42a,,Lasnamäe linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,1,6590482.0,550452.0
+2315262058721,2026-11-14 00:23:00,0,2,1,Narva mnt,108/2,,Kesklinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,0,6589731.0,545245.0
+2315262058760,2026-11-14 05:19:00,0,1,1,Pärnu mnt,41a,,Kesklinna linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6588130.0,542228.0
+2315262058829,2026-11-14 16:54:00,0,1,3,Liivalaia tn,8,,Kesklinna linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6587956.0,542329.0
+2315262058859,2026-11-14 19:44:00,0,1,3,Peterburi tee,48,,Lasnamäe linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6587916.0,546568.0
+2315262059130,2026-11-16 11:56:00,0,1,1,Sepapaja tn,12/1,,Lasnamäe linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,0,6587326.0,545786.0
+2317262053808,2026-11-16 13:59:00,0,1,1,Raja tn,4c,,Mustamäe linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,1,6584359.0,537742.0
+2315262059251,2026-11-16 21:33:00,0,1,2,Pärnu mnt,107,,Kesklinna linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,1,6586723.0,542060.0
+2317262053897,2026-11-16 22:52:00,0,1,2,Vabaduse pst,,Väikese Illimari tn,Nõmme linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6582052.0,538203.0
+2315262059286,2026-11-17 08:05:00,0,1,1,Vormsi tn,16,,Lasnamäe linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6591024.0,549440.0
+2315262059291,2026-11-17 09:19:00,0,1,1,Odra tn,,Masina tn,Kesklinna linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6588009.0,543927.0
+2317262054183,2026-11-18 00:00:00,0,1,2,Madala tn,,Sõle tn,Põhja-Tallinna linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6590288.0,539279.0
+2317262054193,2026-11-18 16:58:00,0,1,1,Telliskivi tn,48/1,,Põhja-Tallinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,1,6589137.0,541152.0
+2315262059573,2026-11-18 18:09:00,0,1,1,Narva mnt,,,Lasnamäe linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,1,6591063.0,549002.0
+2317262054372,2026-11-19 17:51:00,0,1,1,Paldiski mnt,227,,Haabersti linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6585751.0,535731.0
+2317262054379,2026-11-19 18:22:00,0,1,0,Õismäe tee,95,,Haabersti linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,0,6586071.0,536287.0
+2315262059777,2026-11-19 20:26:00,0,1,1,Laagna tee,,,Lasnamäe linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6588487.0,544535.0
+2317262054493,2026-11-20 13:34:00,0,1,1,Sõpruse pst,261,,Mustamäe linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6584613.0,538458.0
+2317262054510,2026-11-20 15:50:00,0,1,0,Maleva tn,,,Põhja-Tallinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,0,6591312.0,538894.0
+2315262059914,2026-11-20 16:36:00,0,1,1,Majaka tn,19,,Lasnamäe linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6588183.0,544831.0
+2315262059977,2026-11-20 23:02:00,0,1,1,Pärnu mnt,102,,Kesklinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,1,6586930.0,542011.0
+2315262059998,2026-11-21 01:21:00,0,1,2,J. Smuuli tee,,Punane tn,Lasnamäe linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6588428.0,547328.0
+2315262060021,2026-11-21 03:29:00,0,1,1,K. Kärberi tn,50,,Lasnamäe linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,1,6590250.0,550539.0
+2317262054732,2026-11-21 22:36:00,0,1,1,Tööstuse tn,101,,Põhja-Tallinna linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,1,6590866.0,540017.0
+2317262054741,2026-11-21 23:31:00,0,1,2,Rannamõisa tee,4c,,Haabersti linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,1,6587643.0,536314.0
+2315262060176,2026-11-22 00:14:00,0,1,2,Laagna tee,,,Lasnamäe linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6588487.0,544535.0
+2315262060322,2026-11-22 23:32:00,0,1,1,Lasnamäe tn,14,,Lasnamäe linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,1,6588350.0,544639.0
+2315262060409,2026-11-23 15:19:00,0,1,2,Järvevana tee,,Veerenni tn,Kesklinna linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6586373.0,543052.0
+2317262055024,2026-11-23 16:30:00,0,1,1,Akadeemia tee,,,Mustamäe linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6584590.0,538145.0
+2317262055017,2026-11-23 18:22:00,0,1,1,Pärnu mnt,161,,Nõmme linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6583928.0,540856.0
+2315262060452,2026-11-23 19:25:00,0,1,0,Väike-Pääsukese tn,5,,Kesklinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,0,6588646.0,543157.0
+2317262055071,2026-11-24 06:19:00,1,0,1,Ehitajate tee,122,,Haabersti linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,1,6586753.0,537265.0
+2317262055149,2026-11-24 16:08:00,0,1,2,J. Sütiste tee,16,,Mustamäe linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6584636.0,539571.0
+2317262055390,2026-11-26 07:21:00,1,0,2,TALLINN - PALDISKI,,,Haabersti linnaosa,Jalakäijaõnnetus,Jalakäijaõnnetus,1,0,0,6586383.0,537291.0
+2315262060850,2026-11-26 10:51:00,0,1,3,Laagna tee,,,Lasnamäe linnaosa,Kokkupõrge,Kokkupõrge vähemalt kahe sõiduki vahel,0,0,0,6588487.0,544535.0
+2315262060920,2026-11-26 16:43:00,0,1,1,Suur-Sõjamäe tn,4/1,,Lasnamäe linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,1,0,6587474.0,545207.0
+2317262055689,2026-11-28 03:32:00,0,1,1,Toompuiestee,37,,Põhja-Tallinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,1,6589356.0,541831.0
+2315262061222,2026-11-28 03:40:00,0,1,1,Vabaduse väljak,3,,Kesklinna linnaosa,Ühesõidukiõnnetus,Ühesõidukiõnnetus,0,0,1,6588555.0,542296.0

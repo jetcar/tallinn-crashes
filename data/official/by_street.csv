@@ -1,60 +1,60 @@
 street,crashes
-Pärnu mnt,482
-Paldiski mnt,343
-Narva mnt,340
-Sõpruse pst,287
-Tartu mnt,225
+Pärnu mnt,488
+Paldiski mnt,347
+Narva mnt,342
+Sõpruse pst,290
+Tartu mnt,226
 A. H. Tammsaare tee,199
-Peterburi tee,172
-Sõle tn,163
+Peterburi tee,173
+Sõle tn,164
+Ehitajate tee,158
 Mustamäe tee,157
-Ehitajate tee,156
-Õismäe tee,149
-Laagna tee,132
+Õismäe tee,150
+Laagna tee,135
 Kopli tn,131
 Endla tn,129
-Punane tn,126
+Punane tn,128
+Vabaduse pst,96
 Pirita tee,96
-Vabaduse pst,94
 (unknown),93
+Toompuiestee,91
 E. Vilde tee,88
-Toompuiestee,88
-Akadeemia tee,85
-J. Smuuli tee,84
-Liivalaia tn,77
+Akadeemia tee,86
+J. Smuuli tee,85
+Liivalaia tn,78
 Tehnika tn,77
 Gonsiori tn,76
 Kadaka tee,72
 Estonia pst,71
-Linnamäe tee,70
+Linnamäe tee,71
 Mustakivi tee,70
-Suur-Sõjamäe tn,66
-Järvevana tee,66
-Telliskivi tn,65
-Tööstuse tn,62
+Järvevana tee,68
+Suur-Sõjamäe tn,67
+Telliskivi tn,66
+Tööstuse tn,63
+K. Kärberi tn,62
 Merivälja tee,61
-K. Kärberi tn,60
-Tulika tn,60
+Tulika tn,61
 Männiku tee,56
 Ahtri tn,55
-Majaka tn,54
+Majaka tn,55
 Mere pst,51
-J. Sütiste tee,49
+J. Sütiste tee,50
 Põhja pst,48
-Rannamõisa tee,47
+Rannamõisa tee,48
 Nõmme tee,46
-Viljandi mnt,45
+Viljandi mnt,46
 Pae tn,42
 Kadaka pst,41
 Juhkentali tn,41
+Järveotsa tee,41
 Ristiku tn,40
 Pärnamäe tee,40
-Järveotsa tee,40
+Rävala pst,39
 Raadiku tn,39
-Rävala pst,38
 Valdeku tn,38
 Tondi tn,37
-Kaarli pst,35
+Kaarli pst,36
 Kolde pst,35
 F. R. Kreutzwaldi tn,33
 Pallasti tn,32
@@ -88,11 +88,11 @@ A. Laikmaa tn,19
 Rannamäe tee,19
 Läänemere tee,19
 Viru väljak,18
+Vabaduse väljak,18
 Ussimäe tee,18
 Valge tn,17
 Keskuse tn,17
 Tähetorni tn,17
-Vabaduse väljak,17
 Erika tn,17
 Sadama tn,16
 Teatri väljak,16
@@ -106,16 +106,16 @@ Võidujooksu tn,15
 Filtri tee,14
 Kakumäe tee,14
 Hobujaama tn,14
+Ümera tn,14
 Koidu tn,14
+Lasnamäe tn,14
 Vikerlase tn,13
 J. Vilmsi tn,13
 Rummu tee,13
 Koskla tn,13
-Ümera tn,13
 J. Koorti tn,13
 Laeva tn,13
 Puhangu tn,13
-Lasnamäe tn,13
 Kari tn,12
 Sakala tn,12
 Raudtee tn,12
@@ -127,23 +127,25 @@ Turu plats,11
 Jõe tn,11
 Kentmanni tn,10
 Osmussaare tn,10
+Madala tn,10
 J. Poska tn,10
 Lubja tn,10
 Tervise tn,10
 Vana-Rannamõisa tee,10
+Odra tn,10
+Uus-Sadama tn,10
 Suur-Karja tn,9
 Lootsi tn,9
 Mäepealse tn,9
 A. Lauteri tn,9
-Madala tn,9
 Vesivärava tn,9
 Lootuse pst,9
 Tõnismägi,9
 Tuulemaa tn,9
+Maleva tn,9
 P. Pinna tn,9
+Vormsi tn,9
 Kivimurru tn,9
-Odra tn,9
-Uus-Sadama tn,9
 Pikk tn,8
 Randla tn,8
 Lükati tee,8
@@ -151,12 +153,10 @@ Muuga tee,8
 Rohu tn,8
 Jaama tn,8
 Sihi tn,8
-Maleva tn,8
 Tornimäe tn,8
 Laki tn,8
 Wismari tn,8
 Vääna tn,8
-Vormsi tn,8
 Purde tn,8
 Vana-Kuuli tn,8
 Katleri tn,8
@@ -182,6 +182,7 @@ Marja tn,6
 Volta tn,6
 Õie tn,6
 Kalevipoja põik,6
+TALLINN - PALDISKI,6
 Tuuliku tee,6
 TALLINNA  RINGTEE,6
 Ehte tn,6
@@ -197,10 +198,12 @@ Härjapea tn,5
 Tondiraba tn,5
 Bensiini tn,5
 Vana-Kalamaja tn,5
+Lagedi tee,5
 Filmi tn,5
 Ranniku tee,5
 Komandandi tee,5
 Lõõtsa tn,5
+Siili tn,5
 F. R. Faehlmanni tn,5
 Lai tn,5
 Kiili tn,5
@@ -208,6 +211,7 @@ K. Türnpu tn,5
 Tähe tn,5
 Nunne tn,5
 Kivisilla tn,5
+Vesilennuki tn,5
 L. Koidula tn,5
 Ädala tn,5
 V. Reimani tn,5
@@ -219,19 +223,18 @@ Vasara tn,5
 Martsa tn,5
 Tedre tn,5
 Järve tn,5
+Päevalille tn,5
 Õle tn,5
 Veskimetsa tn,4
 Mõisa tn,4
 Kauba tn,4
 Suur Rannavärav,4
-Lagedi tee,4
-TALLINN - PALDISKI,4
 Rotermanni tn,4
 Ravi tn,4
-Siili tn,4
 Loitsu tn,4
 Regati pst,4
 Asula tn,4
+Niine tn,4
 Inseneri tn,4
 Toompea tn,4
 Pikksilma tn,4
@@ -240,7 +243,6 @@ Luha tn,4
 Graniidi tn,4
 TALLINN - RAPLA - TÜRI,4
 Valukoja tn,4
-Vesilennuki tn,4
 Asunduse tn,4
 Tihase tn,4
 Purje tn,4
@@ -259,7 +261,6 @@ Turba tn,4
 Lille tn,4
 Helme tn,4
 Merirahu tn,4
-Päevalille tn,4
 Merimetsa tee,4
 Keldrimäe tn,4
 Vabriku tn,4
@@ -272,7 +273,6 @@ Kuuli tn,3
 Aru tn,3
 Metsavahi tee,3
 Saku tn,3
-Niine tn,3
 Kalda tn,3
 Maneeži tn,3
 Uus-Maleva tn,3
@@ -291,6 +291,7 @@ Katusepapi tn,3
 Räägu tn,3
 Alevi tn,3
 Kase tn,3
+Raja tn,3
 Lahepea tn,3
 P. Kerese tn,3
 Silikaltsiidi tn,3
@@ -361,7 +362,6 @@ Mõisapõllu tn,2
 Mardi tn,2
 Tammede pst,2
 Teaduspargi tn,2
-Raja tn,2
 Suusa tn,2
 Kuke tn,2
 Toominga tn,2
@@ -395,6 +395,7 @@ Valgevase tn,2
 Mähe-Kaasiku tee,2
 Mäe tn,2
 Kaeravälja tn,2
+Nelgi tn,2
 Virve tn,2
 Kesk-Sõjamäe tn,2
 Marsi tn,2
@@ -425,6 +426,7 @@ Leiva tn,2
 Rahvakooli tee,2
 Piibelehe tn,2
 Sossimäe tn,2
+Sepapere tn,2
 Energia tn,2
 Abara tn,2
 Tulekivi tn,2
@@ -535,7 +537,6 @@ Taludevahe tn,1
 Vana turg,1
 Marati tn,1
 Päikese pst,1
-Nelgi tn,1
 Gildi tn,1
 Lilleoru tee,1
 A. Alle tn,1
@@ -618,7 +619,6 @@ Rukki tn,1
 Pille tn,1
 Mahla tn,1
 Hirve tn,1
-Sepapere tn,1
 Havi tn,1
 J. Köleri tn,1
 Looga tn,1
@@ -667,3 +667,7 @@ Talviku tn,1
 J. Kunderi põik,1
 Tanuma tn,1
 Püü tn,1
+Köie tn,1
+Nurmenuku tee,1
+Sepapaja tn,1
+Väike-Pääsukese tn,1
